@@ -19,7 +19,7 @@ The dashboard provides insights into election results at the All India and West 
 
 Here is a preview of the Power BI dashboard:
 
-![Power BI Dashboard Preview](Preview/dashboard-preview.jpg)
+![All India Dashboard](Preview/all-india-dashboard.jpg)
 
 ### 2. West Bengal Election Dashboard
 - Total constituencies: 42

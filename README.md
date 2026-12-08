@@ -15,6 +15,11 @@ The dashboard provides insights into election results at the All India and West 
 - Others: 16 seats
 - Total voters: 981M
 - Top four parties by seats: BJP, INC, SP and AITC.
+  ## 📊 Dashboard Preview
+
+Here is a preview of the Power BI dashboard:
+
+![Power BI Dashboard Preview](Preview/dashboard-preview.png)
 
 ### 2. West Bengal Election Dashboard
 - Total constituencies: 42

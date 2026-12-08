@@ -18,7 +18,7 @@ The dashboard provides insights into election results at the All India and West 
 ## 📊 Power BI Dashboard Preview
 
 ### 1. All India Lok Sabha Election 2024
-![All India Dashboard](./images/all-india-loksava-election-2024-result.png)
+![State-Wise-lok-sabha-election-2024-power-bi-dashboard](./images/all-india-loksava-election-2024-result.png)
 
 ### 2. West Bengal Lok Sabha Election 2024
 

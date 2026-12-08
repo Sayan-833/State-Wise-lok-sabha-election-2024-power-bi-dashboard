@@ -22,7 +22,7 @@ The dashboard provides insights into election results at the All India and West 
 
 ### 2. West Bengal Lok Sabha Election 2024
 
-<img src="./Preview/all-india-loksava-election-2024-result.png" alt="West Bengal Dashboard" width="100%">
+<img src="/all-india-loksava-election-2024-result.png" alt="West Bengal Dashboard" width="100%">
 
 ### 2. West Bengal Election Dashboard
 - Total constituencies: 42

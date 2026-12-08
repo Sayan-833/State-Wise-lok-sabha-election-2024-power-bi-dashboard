@@ -18,11 +18,8 @@ The dashboard provides insights into election results at the All India and West 
 ## 📊 Power BI Dashboard Preview
 
 ### 1. All India Lok Sabha Election 2024
-![All India Dashboard](/images/all-india-loksava-election-2024-result.png)
-
-### 2. West Bengal Lok Sabha Election 2024
-
 <img src="/all-india-loksava-election-2024-result.png" alt="West Bengal Dashboard" width="100%">
+
 
 ### 2. West Bengal Election Dashboard
 - Total constituencies: 42
@@ -31,6 +28,11 @@ The dashboard provides insights into election results at the All India and West 
 - Others: 0 seats
 - Total voters: 76M
 - Party-wise results: AITC, BJP, INC and other parties.
+## 📊 Power BI Dashboard Preview
+###  West Bengal Lok Sabha Election 2024
+
+<img src="/all-india-loksava-election-2024-result.png" alt="West Bengal Dashboard" width="100%">
+
 
 ## Tools & Technologies
 - Microsoft Power BI

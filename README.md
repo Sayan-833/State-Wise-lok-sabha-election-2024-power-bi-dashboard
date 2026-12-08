@@ -15,11 +15,15 @@ The dashboard provides insights into election results at the All India and West 
 - Others: 16 seats
 - Total voters: 981M
 - Top four parties by seats: BJP, INC, SP and AITC.
-  ## 📊 Dashboard Preview
+ ## 📊 Power BI Dashboard Preview
 
-Here is a preview of the Power BI dashboard:
+### 1. All India Lok Sabha Election 2024
 
-[All India Dashboard](Preview/all-india-dashboard.jpg)
+![All India Dashboard](Preview/all-india-dashboard.jpg)
+
+### 2. West Bengal Lok Sabha Election 2024
+
+![West Bengal Dashboard](Preview/west-bengal-dashboard.jpg)
 
 ### 2. West Bengal Election Dashboard
 - Total constituencies: 42
